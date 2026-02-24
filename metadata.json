@@ -1,0 +1,7 @@
+{
+  "name": "Oneiros: Surreal Dream Journal",
+  "description": "A multi-modal dream journal that transcribes voice recordings, generates surrealist imagery, and provides psychological interpretations of your dreams.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
